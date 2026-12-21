@@ -19,7 +19,7 @@ This project utilizes the MoveBase and MVSim packages to achieve autonomous navi
    ```roslaunch car_control start_navigation.launch```
 
 ## License
-This project is licensed under the MIT License. See the LICENSE file for more information.
+This project is licensed under the MITNC-1.0. See the LICENSE file for more information.
 
 ## Acknowledgements
 This project was inspired by [ROS Navigation Stack Tutorials](http://wiki.ros.org/navigation).
